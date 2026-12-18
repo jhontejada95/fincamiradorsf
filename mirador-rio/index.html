@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirador hacia el Río — Finca Mirador Ser Feliz</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1C3629',
+        'on-primary': '#FFFFFF',
+        'secondary': '#F2C15A',
+        'on-secondary': '#261900',
+        'tertiary': '#284B37',
+        'on-tertiary': '#FFFFFF',
+        'surface': '#F9F7F1',
+        'on-surface': '#1C3629',
+        'surface-container-low': '#FEFCF6',
+        'surface-container': '#F3F1EB',
+        'surface-sage': '#E6ECE1',
+        'on-surface-sage': '#1C3629',
+        'surface-night': '#0D1B1E',
+        'on-surface-night': '#F9F7F1',
+        'on-surface-variant': '#496455',
+        'outline': '#C8C6C1',
+        'outline-variant': '#E4E2DD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Lora"', 'sans-serif'],
+        'headline': ['"Lora"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="/#inicio" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="images/image_1.png" alt="Logo Finca Mirador Ser Feliz" class="w-11 h-11 rounded-full object-contain shrink-0">
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant">FINCA MIRADOR</span>
+          <span class="font-headline text-headline-sm text-on-surface leading-none">Ser Feliz</span>
+        </div>
+      </a>
+      <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="/#inicio" class="font-body text-label-lg text-on-surface hover:text-tertiary">Inicio</a>
+        <a href="/#experiencias" class="font-body text-label-lg text-primary font-semibold">Experiencias</a>
+        <a href="/#cielo-nocturno" class="font-body text-label-lg text-on-surface hover:text-tertiary">Cielo nocturno</a>
+        <a href="/#nuestra-finca" class="font-body text-label-lg text-on-surface hover:text-tertiary">Nuestra finca</a>
+        <a href="/#contacto" class="font-body text-label-lg text-on-surface hover:text-tertiary">Contacto</a>
+      </nav>
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="https://wa.me/573114755042?text=Hola%2C%20quiero%20conocer%20los%20horarios%20del%20Mirador%20hacia%20el%20r%C3%ADo." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-2.5 font-body text-label-lg hover:bg-tertiary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span>Planea tu visita</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline bg-surface-container-low text-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface px-page-margin py-gutter-md">
+      <nav aria-label="Navegación móvil" class="flex flex-col gap-gutter-md">
+        <a href="/#inicio" class="font-body text-title-md text-on-surface py-1">Inicio</a>
+        <a href="/#experiencias" class="font-body text-title-md text-on-surface py-1">Experiencias</a>
+        <a href="/#cielo-nocturno" class="font-body text-title-md text-on-surface py-1">Cielo nocturno</a>
+        <a href="/#nuestra-finca" class="font-body text-title-md text-on-surface py-1">Nuestra finca</a>
+        <a href="/#contacto" class="font-body text-title-md text-on-surface py-1">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-surface py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <a href="/#experiencias" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline bg-surface-container-low px-gutter-md py-2 font-body text-label-lg text-on-surface hover:bg-surface-sage">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span>Volver a experiencias</span>
+          </a>
+          <span class="font-label text-label-md uppercase text-on-surface-variant">POSTAL DE LEJANÍAS · LEJANÍAS, META</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <span class="font-label text-label-md uppercase text-on-surface-variant">HORIZONTE ABIERTO</span>
+            <h1 class="font-display text-display-md-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Mirador hacia el río <em class="italic text-tertiary">y el valle</em>
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              El corazón que da nombre a nuestra finca: un mirador abierto hacia el río y las montañas de Lejanías donde el tiempo parece detenerse entre aire puro, brisa fresca, atardeceres dorados y noches estrelladas.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">landscape</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface">Vista al valle y río</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Panorámica abierta de día y luces del valle al caer la tarde.</span>
+                </div>
+              </div>
+              <div class="rounded-md bg-surface-container-low border border-outline-variant p-gutter-md flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">nights_stay</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-title text-title-md text-on-surface">Magia diurna y nocturna</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Ideal para fotos en el columpio y para contemplar el cielo nocturno.</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <a href="https://wa.me/573114755042?text=Hola%2C%20quiero%20conocer%20los%20horarios%20del%20Mirador%20hacia%20el%20r%C3%ADo%20en%20Mirador%20Ser%20Feliz." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-3.5 font-body text-label-lg hover:opacity-90">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>Consultar horarios · WhatsApp</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="overflow-hidden rounded-xl border border-outline-variant bg-surface-container-low">
+              <img src="images/image_2.png" alt="Mirador Finca Ser Feliz con columpio y vista nocturna al valle" class="w-full aspect-[4/3] object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-surface-sage text-on-surface-sage py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase text-on-surface-variant">FOTOGRAFÍAS REALES</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">El paisaje de Lejanías desde nuestra finca</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <div class="overflow-hidden rounded-lg border border-outline-variant bg-surface-container-low">
+            <img src="images/image_3.png" alt="Vista panorámica de día hacia el valle y el río" class="w-full aspect-[4/3] object-cover">
+          </div>
+          <div class="overflow-hidden rounded-lg border border-outline-variant bg-surface-container-low">
+            <img src="images/image_4.png" alt="Amanecer y paisaje verde desde el mirador" class="w-full aspect-[4/3] object-cover">
+          </div>
+          <div class="overflow-hidden rounded-lg border border-outline-variant bg-surface-container-low">
+            <img src="images/image_5.png" alt="Cielo nocturno estrellado sobre Finca Mirador Ser Feliz" class="w-full aspect-[4/3] object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-surface py-section">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface">Qué puedes disfrutar aquí</h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="rounded-lg border border-outline-variant bg-surface-container-low p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">check_circle</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface">Un respiro frente al valle</span>
+                <span class="font-body text-body-md text-on-surface-variant">Espacio perfecto para desconectarse del ruido, respirar aire fresco y tomar fotografías inolvidables con quienes más quieres.</span>
+              </div>
+            </div>
+            <div class="rounded-lg border border-outline-variant bg-surface-container-low p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">tips_and_updates</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-title text-title-md text-on-surface">Recomendación</span>
+                <span class="font-body text-body-md text-on-surface-variant">Quédate hasta el atardecer y la noche para ver cómo cambia el paisaje cuando se encienden las estrellas sobre Lejanías.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 rounded-xl bg-tertiary text-on-tertiary p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md uppercase text-secondary">RESERVA DIRECTA</span>
+            <h3 class="font-display text-headline-lg text-on-tertiary">Ven a vivir el mirador</h3>
+            <p class="font-body text-body-md text-on-tertiary/90">Escríbenos por WhatsApp para planear tu pasadía o estadía y disfrutar la vista de día y de noche.</p>
+          </div>
+          <a href="https://wa.me/573114755042?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Mirador%20hacia%20el%20r%C3%ADo%20en%20Finca%20Mirador%20Ser%20Feliz." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-3.5 font-body text-label-lg hover:opacity-90">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span>Escribir al +57 311 475 5042</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-surface-container py-section border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <h2 class="font-headline text-headline-md text-on-surface">Explora más experiencias en la finca</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <a href="/puente-colgante/" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm hover:border-primary">
+            <span class="font-title text-title-md text-on-surface">Puente colgante</span>
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="/bicicleta-aerea/" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm hover:border-primary">
+            <span class="font-title text-title-md text-on-surface">Bicicleta aérea</span>
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="/cabanas/" class="rounded-lg bg-surface-container-low border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm hover:border-primary">
+            <span class="font-title text-title-md text-on-surface">Cabañas</span>
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-surface text-on-surface border-t border-outline-variant pt-gutter-xl pb-24">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="images/image_1.png" alt="Logo Finca Mirador Ser Feliz" class="w-12 h-12 rounded-full object-contain shrink-0">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm uppercase text-on-surface-variant">FINCA MIRADOR</span>
+              <span class="font-headline text-headline-sm text-on-surface">Ser Feliz</span>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm text-pretty">Un rincón en Lejanías, Meta, para descansar, respirar aire puro y disfrutar de lo que de verdad importa, de día y bajo las estrellas.</p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant">DESCUBRE</span>
+          <a href="/#experiencias" class="font-body text-body-md text-on-surface hover:text-tertiary">Experiencias</a>
+          <a href="/#cielo-nocturno" class="font-body text-body-md text-on-surface hover:text-tertiary">Cielo nocturno</a>
+          <a href="/#nuestra-finca" class="font-body text-body-md text-on-surface hover:text-tertiary">Nuestra finca</a>
+          <a href="/#contacto" class="font-body text-body-md text-on-surface hover:text-tertiary">Planea tu visita</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-on-surface-variant">NOS ENCONTRAMOS AQUÍ</span>
+          <div class="flex items-center gap-gutter-xs text-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+            <span class="font-body text-body-md">Lejanías, Meta, Colombia</span>
+          </div>
+          <a href="https://wa.me/573114755042?text=Hola%20Finca%20Mirador%20Ser%20Feliz%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-primary font-semibold hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span>WhatsApp: +57 311 475 5042</span>
+          </a>
+        </div>
+      </div>
+      <div class="pt-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm text-on-surface-variant font-body text-body-sm">
+        <span>© 2026 Finca Mirador Ser Feliz · Lejanías, Meta.</span>
+        <span>Ven, vive la experiencia y descubre por qué aquí comienza otro espectáculo.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573114755042?text=Hola%20Finca%20Mirador%20Ser%20Feliz%2C%20quiero%20reservar%20mi%20visita." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp al +57 311 475 5042" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-md py-3 font-body text-label-lg border border-primary/20 hover:scale-105">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (toggleBtn && mobileMenu) {
+        toggleBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) { mobileMenu.removeAttribute('hidden'); toggleBtn.setAttribute('aria-expanded', 'true'); }
+          else { mobileMenu.setAttribute('hidden', ''); toggleBtn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
