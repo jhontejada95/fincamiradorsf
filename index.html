@@ -119,8 +119,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <meta name="twitter:title" content="Finca Mirador Ser Feliz | Turismo en Lejanías, Meta">
   <meta name="twitter:description" content="Finca turística en Lejanías, Meta, Colombia: cabañas, piscina, restaurante, aventura, mirador y experiencias para disfrutar el Llano.">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://fincamiradorserfeliz.lat/#business","name":"Finca Mirador Ser Feliz","url":"https://fincamiradorserfeliz.lat/","telephone":"+573114755042","image":"https://fincamiradorserfeliz.lat/images/image_1.webp","description":"Finca turística en Lejanías, Meta, Colombia: cabañas, piscina, restaurante, aventura, mirador y experiencias para disfrutar el Llano.","address":{"@type":"PostalAddress","addressLocality":"Lejanías","addressRegion":"Meta","addressCountry":"CO"},"areaServed":[{"@type":"City","name":"Lejanías"},{"@type":"AdministrativeArea","name":"Meta"}],"sameAs":["https://www.instagram.com/fincamiradorsf/","https://www.facebook.com/FincaMiradorSF","https://www.tiktok.com/@finca.mirador.ser"]}</script>
-</head>
-<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<style id="mobile-layout-fixes">
+@media (max-width: 640px) {
+  html, body { overflow-x: hidden; }
+  #experiences-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .exp-card { min-width: 0 !important; width: 100%; }
+  .exp-card > footer { flex-wrap: wrap; }
+  .exp-card > footer > a { max-width: 100%; }
+  .social-links { flex-wrap: wrap; }
+  img { max-width: 100%; }
+}
+</style></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
 
   <!-- Header -->
   <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
@@ -511,7 +521,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="relative overflow-hidden rounded-xl border border-on-surface-night/15">
             <img src="images/image_11.webp" alt="Cielo nocturno estrellado real sobre Finca Mirador Ser Feliz en Lejanías, Meta" class="w-full aspect-[16/10] object-cover">
           </div>
-          <div class="grid grid-cols-3 gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
             <div class="rounded-md bg-tertiary/30 border border-on-surface-night/15 p-gutter-md flex flex-col gap-gutter-xs">
               <span class="material-symbols-outlined text-title-lg text-secondary" aria-hidden="true">auto_awesome</span>
               <span class="font-title text-title-md text-on-surface-night" data-design-text-token="title-md">Sin telescopio</span>
@@ -693,7 +703,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <span>Ven, vive la experiencia y descubre por qué aquí comienza otro espectáculo.</span>
       </div>
     </div>
-  </footer>
+  <p data-xcala-credit class="mt-5 pt-4 border-t border-outline-variant text-center text-xs text-on-surface-variant">Desarrollado por <a href="https://xcalalabs.lat/" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary hover:underline">Xcala Labs</a></p></footer>
 
   <!-- Floating WhatsApp Quick Action -->
   <a href="https://wa.me/573114755042?text=Hola%20Finca%20Mirador%20Ser%20Feliz%2C%20quiero%20reservar%20mi%20visita." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp al +57 311 475 5042" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-md py-3 font-body text-label-lg border border-primary/20 transition-transform duration-state-change ease-state-change hover:scale-105">
